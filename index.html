@@ -1,212 +1,182 @@
-
+ 
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#063568">
-<meta name="description" content="Gazeta de Cidreira Litoral Norte - Informação com responsabilidade e compromisso com a verdade.">
+<meta name="description" content="Gazeta de Cidreira Litoral Norte. Notícias, informação e a voz da comunidade.">
 <title>Gazeta de Cidreira | Litoral Norte</title>
 
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  background: #f3f6fa;
-  color: #172536;
-}
-
-header {
-  background: #063568;
-  color: white;
-  padding: 22px 15px;
-  text-align: center;
-}
-
-.logo {
-  font-size: 25px;
-  font-weight: bold;
-  letter-spacing: 1px;
-}
-
-.subtitle {
-  color: #9edcff;
-  font-weight: bold;
-  margin-top: 5px;
-  letter-spacing: 3px;
-}
-
-header p {
-  font-size: 12px;
-  margin-top: 12px;
-}
-
-nav {
-  background: #fff;
-  padding: 14px 10px;
-  display: flex;
-  gap: 20px;
-  overflow-x: auto;
-  white-space: nowrap;
-  border-bottom: 1px solid #ddd;
-}
-
-nav a {
-  color: #063568;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: bold;
-}
-
-main {
-  max-width: 1000px;
-  margin: auto;
-  padding: 20px 14px;
-}
-
-.section-title {
-  color: #063568;
-  border-left: 5px solid #16a8e8;
-  padding-left: 10px;
-  margin-bottom: 18px;
-}
-
-.feature {
-  background: white;
-  border-radius: 10px;
-  padding: 22px;
-  margin-bottom: 25px;
-  box-shadow: 0 2px 9px #00000012;
-}
-
-.feature h2 {
-  color: #063568;
-  margin-bottom: 10px;
-}
-
-.feature p {
-  line-height: 1.6;
-  color: #536274;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 15px;
-}
-
-.card {
-  background: white;
-  border-radius: 10px;
-  padding: 18px;
-  box-shadow: 0 2px 9px #00000012;
-}
-
-.card h3 {
-  color: #063568;
-  margin: 10px 0;
-}
-
-.card p {
-  color: #657386;
-  font-size: 14px;
-  line-height: 1.5;
-}
-
-.tag {
-  color: #078ac8;
-  font-size: 12px;
-  font-weight: bold;
-}
-
-footer {
-  background: #063568;
-  color: white;
-  padding: 28px 15px;
-  text-align: center;
-  margin-top: 35px;
-  line-height: 1.8;
-  font-size: 13px;
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f2f5f9;color:#172536}
+a{text-decoration:none;color:inherit}
+.topbar{background:#04294f;color:white;padding:9px 5%;font-size:12px}
+header{background:#063568;color:white;padding:23px 5%;display:flex;align-items:center;gap:15px}
+.emblem{width:64px;height:64px;border:2px solid #9edcff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;flex-shrink:0}
+.brand h1{font-size:clamp(19px,4vw,29px);letter-spacing:.5px}
+.brand strong{display:block;color:#91dfff;letter-spacing:5px;margin-top:5px;font-size:14px}
+.brand p{font-size:11px;margin-top:7px;color:#dcecff}
+nav{background:white;display:flex;gap:23px;padding:15px 5%;overflow-x:auto;white-space:nowrap;border-bottom:1px solid #ddd}
+nav a{font-size:13px;font-weight:bold;color:#063568}
+nav a:hover{color:#159bdb}
+.container{max-width:1150px;margin:auto;padding:25px 15px}
+.section-title{font-size:21px;color:#063568;border-left:5px solid #13a6e4;padding-left:12px;margin:10px 0 20px}
+.breaking{background:#e5f5ff;padding:12px 15px;border-radius:5px;margin-bottom:24px;font-size:13px;color:#063568}
+.breaking b{background:#087fc1;color:white;padding:6px 9px;border-radius:3px;margin-right:8px}
+.hero{background:linear-gradient(110deg,#063568,#087eb5);color:white;border-radius:9px;padding:30px 23px;margin-bottom:30px}
+.hero span{font-size:12px;color:#a6e6ff;font-weight:bold;letter-spacing:2px}
+.hero h2{font-size:29px;margin:13px 0}
+.hero p{font-size:14px;line-height:1.7;max-width:650px;color:#e0efff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:17px}
+.card{background:white;border-radius:8px;overflow:hidden;box-shadow:0 2px 10px #0000000c}
+.photo{height:135px;background:linear-gradient(135deg,#d4e9f6,#91c6e3);display:flex;align-items:center;justify-content:center;color:#063568;font-size:38px}
+.card-content{padding:17px}
+.category{font-size:11px;color:#078cc7;font-weight:bold;letter-spacing:1px}
+.card h3{font-size:17px;color:#063568;margin:9px 0}
+.card p{font-size:13px;line-height:1.6;color:#687789}
+.card .date{font-size:11px;color:#8995a3;margin-top:12px}
+.regions{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.region{background:white;border:1px solid #dce5ee;border-radius:6px;padding:16px 10px;text-align:center;color:#063568;font-weight:bold;font-size:13px}
+.region:hover{background:#e5f5ff}
+.community{background:white;padding:25px;border-radius:8px;margin-top:30px;border-left:5px solid #0a9edc}
+.community h2{color:#063568;margin-bottom:10px}
+.community p{font-size:14px;line-height:1.7;color:#607080}
+footer{background:#04294f;color:white;text-align:center;padding:30px 15px;margin-top:40px}
+footer h2{font-size:19px}
+footer p{font-size:12px;line-height:1.9;color:#d6e8f7;margin-top:10px}
+footer a{color:#91dfff}
+@media(max-width:500px){
+header{padding:19px 14px}
+.emblem{width:53px;height:53px;font-size:26px}
+.brand p{font-size:10px}
+.hero h2{font-size:23px}
+.container{padding:20px 12px}
 }
 </style>
 </head>
 
 <body>
 
+<div class="topbar">
+GAZETA DE CIDREIRA | JORNALISMO REGIONAL
+</div>
+
 <header>
-  <div class="logo">GAZETA DE CIDREIRA</div>
-  <div class="subtitle">LITORAL NORTE</div>
-  <p>Informação com responsabilidade e compromisso com a verdade.</p>
+<div class="emblem">⚓</div>
+<div class="brand">
+<h1>GAZETA DE CIDREIRA</h1>
+<strong>LITORAL NORTE</strong>
+<p>Informação com responsabilidade e compromisso com a verdade.</p>
+</div>
 </header>
 
 <nav>
-  <a href="#">Início</a>
-  <a href="#cidreira">Cidreira</a>
-  <a href="#regiao">Litoral Norte</a>
-  <a href="#esportes">Esportes</a>
-  <a href="#tempo">Previsão do tempo</a>
-  <a href="#contato">Contato</a>
+<a href="#">INÍCIO</a>
+<a href="#cidreira">CIDREIRA</a>
+<a href="#regiao">REGIÃO</a>
+<a href="#politica">POLÍTICA</a>
+<a href="#esportes">ESPORTES</a>
+<a href="#tempo">PREVISÃO DO TEMPO</a>
+<a href="#comunidade">COMUNIDADE</a>
 </nav>
 
-<main>
+<main class="container">
 
-<section class="feature">
-  <h2>Bem-vindo à Gazeta de Cidreira</h2>
-  <p>
-    Seu portal de notícias do Litoral Norte gaúcho.
-    Informação local, jornalismo, entrevistas e a voz da comunidade.
-  </p>
-</section>
-
-<h2 class="section-title" id="cidreira">Últimas notícias</h2>
-
-<div class="grid">
-  <article class="card">
-    <span class="tag">CIDREIRA</span>
-    <h3>Notícias de Cidreira</h3>
-    <p>Acompanhe as principais informações do município.</p>
-  </article>
-
-  <article class="card">
-    <span class="tag">LITORAL NORTE</span>
-    <h3>Notícias da região</h3>
-    <p>Informações dos municípios do Litoral Norte gaúcho.</p>
-  </article>
-
-  <article class="card" id="esportes">
-    <span class="tag">ESPORTES</span>
-    <h3>Esporte regional</h3>
-    <p>Acompanhe notícias esportivas e a dupla Grenal.</p>
-  </article>
-
-  <article class="card" id="tempo">
-    <span class="tag">PREVISÃO DO TEMPO</span>
-    <h3>Tempo no Litoral</h3>
-    <p>Em breve, informações meteorológicas atualizadas.</p>
-  </article>
+<div class="breaking">
+<b>GAZETA</b>
+Portal regional de notícias do Litoral Norte gaúcho.
 </div>
 
-<section class="feature" id="regiao" style="margin-top:25px">
-  <h2>A voz da comunidade</h2>
-  <p>
-    Sua participação é importante.
-    Envie sugestões, reclamações e informações para nossa redação.
-  </p>
+<section class="hero">
+<span>PORTAL DE NOTÍCIAS • LITORAL NORTE</span>
+<h2>A informação que aproxima a comunidade.</h2>
+<p>
+Acompanhe notícias, acontecimentos, entrevistas e informações
+dos municípios do Litoral Norte do Rio Grande do Sul.
+Nossa referência e compromisso permanecem com Cidreira.
+</p>
+</section>
+
+<h2 class="section-title" id="cidreira">Destaques de Cidreira</h2>
+
+<div class="grid">
+<article class="card">
+<div class="photo">🌊</div>
+<div class="card-content">
+<span class="category">CIDREIRA</span>
+<h3>Notícias do município</h3>
+<p>Espaço destinado às principais notícias e acontecimentos de Cidreira.</p>
+<div class="date">Área de notícias</div>
+</div>
+</article>
+
+<article class="card">
+<div class="photo">🏛️</div>
+<div class="card-content" id="politica">
+<span class="category">POLÍTICA</span>
+<h3>Política e administração</h3>
+<p>Acompanhe informações sobre a administração pública e a política regional.</p>
+<div class="date">Área de notícias</div>
+</div>
+</article>
+
+<article class="card">
+<div class="photo">🎙️</div>
+<div class="card-content" id="comunidade">
+<span class="category">COMUNIDADE</span>
+<h3>A voz da comunidade</h3>
+<p>Espaço para entrevistas, sugestões e assuntos de interesse da população.</p>
+<div class="date">Área de notícias</div>
+</div>
+</article>
+
+<article class="card">
+<div class="photo">⚽</div>
+<div class="card-content" id="esportes">
+<span class="category">ESPORTES</span>
+<h3>Esporte regional</h3>
+<p>Notícias esportivas, futebol gaúcho e dupla Grenal.</p>
+<div class="date">Área de notícias</div>
+</div>
+</article>
+</div>
+
+<h2 class="section-title" id="regiao" style="margin-top:35px">Nossa cobertura regional</h2>
+
+<div class="regions">
+<div class="region">📍 Cidreira</div>
+<div class="region">📍 Balneário Pinhal</div>
+<div class="region">📍 Magistério</div>
+<div class="region">📍 Quintão</div>
+<div class="region">📍 Tramandaí</div>
+<div class="region">📍 Imbé</div>
+<div class="region">📍 Osório</div>
+<div class="region">📍 Capão da Canoa</div>
+</div>
+
+<section class="community" id="tempo">
+<h2>Previsão do tempo</h2>
+<p>Em breve, informações meteorológicas atualizadas para Cidreira e os municípios da região.</p>
+</section>
+
+<section class="community">
+<h2>A voz da comunidade</h2>
+<p>Tem uma sugestão de pauta ou informação de interesse público? Entre em contato com a redação da Gazeta.</p>
+<p><strong>WhatsApp:</strong> (51) 99752-2124</p>
 </section>
 
 </main>
 
-<footer id="contato">
-  <strong>GAZETA DE CIDREIRA | LITORAL NORTE</strong>
-  <p>Informação com responsabilidade, compromisso com a verdade e respeito à população.</p>
-  <p>Instagram: @gazetadecidreira</p>
-  <p>E-mail: gazetacidreira@gmail.com</p>
-  <p>© 2026 - Gazeta de Cidreira. Todos os direitos reservados.</p>
+<footer>
+<h2>GAZETA DE CIDREIRA</h2>
+<p>LITORAL NORTE</p>
+<p>Informação com responsabilidade, compromisso com a verdade e respeito à população.</p>
+<p>Instagram: @gazetadecidreira</p>
+<p>E-mail: gazetacidreira@gmail.com</p>
+<p>WhatsApp: (51) 99752-2124</p>
+<p>© 2026 Gazeta de Cidreira. Todos os direitos reservados.</p>
 </footer>
 
 </body>
